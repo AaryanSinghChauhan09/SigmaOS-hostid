@@ -492,5 +492,5 @@ pub fn quote_locale(name: &[u8]) -> Vec<u8> {
 /// hostid does (`id &= 0xffffffff`).
 pub fn host_id() -> u32 {
     // SAFETY: gethostid is always safe to call.
-    (unsafe { libc::gethostid() } as u32) & 0xffff_ffff
+    (unsafe { libc::gethostid() }) as u32
 }
