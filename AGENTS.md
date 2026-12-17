@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - hostid(1)-compatible system information tool
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-hostid-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
