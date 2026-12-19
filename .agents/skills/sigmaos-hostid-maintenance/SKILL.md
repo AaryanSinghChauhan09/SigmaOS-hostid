@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hostid-maintenance
-description: Maintain SigmaOS-hostid (system): hostid(1)-compatible system information tool
+description: "Maintain SigmaOS-hostid (system): hostid(1)-compatible system information tool"
 ---
 
 # SigmaOS-hostid Maintenance & Parity Skill
