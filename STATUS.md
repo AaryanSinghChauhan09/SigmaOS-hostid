@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  hostid
+- Provides:  `hostid`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
