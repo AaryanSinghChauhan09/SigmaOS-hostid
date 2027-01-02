@@ -1,6 +1,7 @@
 ## SigmaOS-hostid
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hostid — Development Plan
 - [hostid_Wiki](hostid_Wiki.md) — SigmaOS-hostid Component Wiki
 
 ## Fleet
